@@ -57,7 +57,6 @@ AI reduced implementation time. Responsibility remained human.
 ---
 
 ## License
->>>>>>> codeberg/main
 
 This project is [MIT Licensed](LICENSE).
 
